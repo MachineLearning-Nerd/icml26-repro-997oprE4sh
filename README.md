@@ -33,8 +33,9 @@ not overgeneralized to structured state spaces.
 
 ## Status
 
-Locally complete: all 5/5 live claims and all destructive controls pass, the
+Publicly submitted for verdict: all 5/5 live claims and all destructive controls pass, the
 independent verifier agrees, 9/9 tests pass, and the fail-closed publication
 gate created a registered 1,723,403-byte Trackio bundle. The guarded publisher
-pushes GitHub first, atomically joins the canonical queue, and accepts success
-only after public HF tag/SHA/Conclusion/artifact readback.
+successfully pushed GitHub first and atomically joined canonical queue entry
+44. The shared drain published `DineshAI/997oprE4sh`; public HF
+tag/SHA/Conclusion/artifact readback passed, including the exact bundle size.
