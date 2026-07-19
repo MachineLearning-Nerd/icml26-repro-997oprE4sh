@@ -1,0 +1,12 @@
+{
+  "paper": "997oprE4sh",
+  "anchored_source": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge/resolve/main/claims_anchored.json",
+  "fallback_source": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge/resolve/main/claims.json",
+  "claims": [
+    "Proposition 3.2 establishes an exact bijection between autoregressive models (ARMs) and energy-based models (EBMs) in function space, via the mapping q(s_t,y_t) = r(s_t,y_t) for y_t=EOS and r(s_t,y_t)+V_q(s_t⊕y_t) otherwise, such that p^ebm_R(y|x) = p^arm_q(y|x) (Proposition 3.2).",
+    "Section 3.3 shows this ARM-EBM bijection corresponds to a special case of the soft Bellman equation from maximum-entropy reinforcement learning, with the soft value function V_q(s_t) capturing implicit lookahead over future tokens (Section 3.3).",
+    "Proposition 4.1 proves that minimizing negative log-likelihood over ARM functions and over EBM functions yields identical minima, showing teacher forcing is optimal in function space (Proposition 4.1).",
+    "An error bound (Proposition 59) shows that distilling an EBM into an ARM yields KL(p^ebm_R, p^arm_q) ≤ 2T·max|q*(s,y)-q(s,y)|, bounding divergence by sequence length T times the maximum logit approximation error (Proposition 59).",
+    "Converting an EBM to an equivalent ARM representation costs O(V^T) (exponential in sequence length), whereas converting an ARM to an EBM representation costs only O(VT) (linear) (Section on computational trade-offs)."
+  ]
+}

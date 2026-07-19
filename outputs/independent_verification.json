@@ -1,0 +1,37 @@
+{
+  "all_five_claims_independently_verified": true,
+  "independent_direct_enumeration": {
+    "examples": 12,
+    "max_bellman_error": 4.440892098500626e-16,
+    "max_inverse_error": 4.440892098500626e-16,
+    "max_kl_violation": -0.7686673204527795,
+    "max_nll_gap": 0.0,
+    "max_probability_error": 1.1102230246251565e-16,
+    "passed": true
+  },
+  "paper": "997oprE4sh",
+  "structural": {
+    "cost_scope_disclosed": true,
+    "counts_pass": true,
+    "exact_counts": {
+      "bellman_rows": 300,
+      "bijection_rows": 300,
+      "conversion_cost_rows": 35,
+      "destructive_control_rows": 300,
+      "kl_rows": 1200,
+      "nll_rows": 60
+    },
+    "expected_counts": {
+      "bellman_rows": 300,
+      "bijection_rows": 300,
+      "conversion_cost_rows": 35,
+      "destructive_control_rows": 300,
+      "kl_rows": 1200,
+      "nll_rows": 60
+    },
+    "horizon_control_pass": true,
+    "raw_thresholds_pass": true,
+    "unique_bijection_grid": true,
+    "unique_kl_grid": true
+  }
+}
