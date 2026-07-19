@@ -297,7 +297,7 @@ OK
 -->
 **📦 Artifact** `outputs/997oprE4sh_full_evidence_bundle.jsonl` · dataset · 1.7 MB
 
-trackio-local-path://outputs/997oprE4sh_full_evidence_bundle.jsonl
+https://huggingface.co/buckets/DineshAI/997oprE4sh-artifacts#logbook-files/outputs/997oprE4sh_full_evidence_bundle.jsonl
 
 
 ---
@@ -567,4 +567,4 @@ OK
 -->
 **📦 Artifact** `outputs/997oprE4sh_full_evidence_bundle.jsonl` · dataset · 1.7 MB
 
-trackio-local-path://outputs/997oprE4sh_full_evidence_bundle.jsonl
+https://huggingface.co/buckets/DineshAI/997oprE4sh-artifacts#logbook-files/outputs/997oprE4sh_full_evidence_bundle.jsonl

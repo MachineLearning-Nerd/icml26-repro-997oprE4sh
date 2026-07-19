@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "Repro - Autoregressive Language Models are Secretly Energy-Based Models",
   "emoji": "🎯",
-  "space_id": null,
+  "space_id": "DineshAI/997oprE4sh",
   "paper": {
     "openreview_id": "997oprE4sh",
     "arxiv_id": "2512.15605v2"
@@ -11,7 +11,7 @@
     "icml2026-repro",
     "paper-997oprE4sh"
   ],
-  "updated_at": "2026-07-19T19:26:17+00:00",
+  "updated_at": "2026-07-19T19:30:05+00:00",
   "root": {
     "slug": "index",
     "title": "Repro - Autoregressive Language Models are Secretly Energy-Based Models",
@@ -67,6 +67,6 @@
       }
     ]
   },
-  "agent_view_tokens": 4442,
-  "revision": "1784489177619969495"
+  "agent_view_tokens": 4489,
+  "revision": "1784489405291815093"
 }
