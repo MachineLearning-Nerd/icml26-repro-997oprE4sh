@@ -1,0 +1,48 @@
+{
+  "repository": {
+    "canonical_name": "icml26-autoregressive-energy-based-models",
+    "original_name": "icml26-repro-997oprE4sh",
+    "owner": "MachineLearning-Nerd",
+    "paper_id": "997oprE4sh",
+    "default_branch": "main"
+  },
+  "paper": {
+    "title": "Autoregressive Language Models are Secretly Energy-Based Models: Insights into the Lookahead Capabilities of Next-Token Prediction",
+    "authors": [
+      "Mathieu Blondel",
+      "Michael E. Sander",
+      "Germain Vivier-Ardisson",
+      "Tianlin Liu",
+      "Vincent Roulet"
+    ],
+    "arxiv_id": "2512.15605",
+    "pinned_version": "v2",
+    "pinned_version_date": "2026-01-29",
+    "arxiv_url": "https://arxiv.org/abs/2512.15605v2",
+    "latest_record_url": "https://arxiv.org/abs/2512.15605",
+    "openreview_url": "https://openreview.net/forum?id=997oprE4sh",
+    "license_note": "The paper source archive is redistributed as retrieved from arXiv; consult the source archive metadata and paper record for its license."
+  },
+  "challenge": {
+    "anchored_claims_url": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge/resolve/main/claims_anchored.json",
+    "fallback_claims_url": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge/resolve/main/claims.json",
+    "claim_count": 5
+  },
+  "paper_artifacts": {
+    "source_archive": {
+      "local_path": "source/arxiv-v2/arxiv-2512.15605v2-source.tar",
+      "bytes": 1016599,
+      "sha256": "fb63f908ce4303b8630b54d6025314eb7e93d2b32d3dca55843f44d9beadee5d"
+    },
+    "primary_tex": {
+      "local_path": "source/arxiv-v2/main.tex",
+      "bytes": 99733,
+      "sha256": "5f0c44df3f610d0ca6d688e5a78d3d4a0f193f78189c2d9d5d6c62b8203733ad"
+    },
+    "primary_pdf": {
+      "local_path": "docs/primary-v2.pdf",
+      "bytes": 1564716,
+      "sha256": "a5fb0b512cfd09d267f2bab8077f35c80afb67c9fb525ce2c4c11a4cb438966c"
+    }
+  }
+}

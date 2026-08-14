@@ -1,0 +1,8 @@
+[project]
+name = "icml26-autoregressive-energy-based-models"
+version = "0.1.0"
+description = "Clean-room reproduction audit for the ARM–EBM function-space equivalence paper"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.3.2",
+]

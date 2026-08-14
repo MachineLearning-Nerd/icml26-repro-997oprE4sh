@@ -3,8 +3,8 @@
   "independent_direct_enumeration": {
     "examples": 12,
     "max_bellman_error": 4.440892098500626e-16,
-    "max_inverse_error": 4.440892098500626e-16,
-    "max_kl_violation": -0.7686673204527795,
+    "max_inverse_error": 5.828670879282072e-16,
+    "max_kl_violation": -0.7686673204527791,
     "max_nll_gap": 0.0,
     "max_probability_error": 1.1102230246251565e-16,
     "passed": true

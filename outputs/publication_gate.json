@@ -1,0 +1,113 @@
+{
+  "artifact_manifest": {
+    "files": 28,
+    "sha256": "428869e48d12bb1b22be2a4aa7108c9fe597506d413392390a8d798fce3cfa4e"
+  },
+  "arxiv": "2512.15605v2",
+  "claim_count": 5,
+  "claims_source_urls": {
+    "anchored": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge/resolve/main/claims_anchored.json",
+    "fallback": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge/resolve/main/claims.json"
+  },
+  "documentation_check_passed": true,
+  "evidence_bundle": {
+    "bytes": 372942,
+    "records": 26,
+    "sha256": "da5534052d7d7e18e61dcbacf3914b3deea7f8912a12fa9da91ab2f800e30967"
+  },
+  "gate_version": "publication-v1",
+  "hygiene": {
+    "passed": true,
+    "scanned_text_files": 24,
+    "tracked_files": 15
+  },
+  "limitations": [
+    "The audit is pinned to arXiv v2 because the challenge source contract is version-specific.",
+    "The numerical checks are exact finite function-space checks, not a rerun of every Transformer experiment.",
+    "The conversion-cost result is scoped to an arbitrary non-merging prefix tree and a local sequence query.",
+    "No competition score or author endorsement is claimed."
+  ],
+  "overall_status": "VERIFIED_SCOPED_ALL_FIVE_CLAIMS",
+  "paper": "997oprE4sh",
+  "possible_points": 10,
+  "publication_gate_passed": true,
+  "results": {
+    "claim_count": 5,
+    "independent_direct_enumeration": {
+      "examples": 12,
+      "max_bellman_error": 4.440892098500626e-16,
+      "max_inverse_error": 5.828670879282072e-16,
+      "max_kl_violation": -0.7686673204527791,
+      "max_nll_gap": 0.0,
+      "max_probability_error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    "possible_points": 10,
+    "structural": {
+      "cost_scope_disclosed": true,
+      "counts_pass": true,
+      "exact_counts": {
+        "bellman_rows": 300,
+        "bijection_rows": 300,
+        "conversion_cost_rows": 35,
+        "destructive_control_rows": 300,
+        "kl_rows": 1200,
+        "nll_rows": 60
+      },
+      "expected_counts": {
+        "bellman_rows": 300,
+        "bijection_rows": 300,
+        "conversion_cost_rows": 35,
+        "destructive_control_rows": 300,
+        "kl_rows": 1200,
+        "nll_rows": 60
+      },
+      "horizon_control_pass": true,
+      "raw_thresholds_pass": true,
+      "unique_bijection_grid": true,
+      "unique_kl_grid": true
+    },
+    "verified_claims": 5
+  },
+  "source": {
+    "archive_members": 17,
+    "artifacts": {
+      "primary_pdf": {
+        "bytes": 1564716,
+        "local_path": "docs/primary-v2.pdf",
+        "sha256": "a5fb0b512cfd09d267f2bab8077f35c80afb67c9fb525ce2c4c11a4cb438966c"
+      },
+      "primary_tex": {
+        "bytes": 99733,
+        "local_path": "source/arxiv-v2/main.tex",
+        "sha256": "5f0c44df3f610d0ca6d688e5a78d3d4a0f193f78189c2d9d5d6c62b8203733ad"
+      },
+      "source_archive": {
+        "bytes": 1016599,
+        "local_path": "source/arxiv-v2/arxiv-2512.15605v2-source.tar",
+        "sha256": "fb63f908ce4303b8630b54d6025314eb7e93d2b32d3dca55843f44d9beadee5d"
+      }
+    },
+    "paper": {
+      "arxiv_id": "2512.15605",
+      "arxiv_url": "https://arxiv.org/abs/2512.15605v2",
+      "authors": [
+        "Mathieu Blondel",
+        "Michael E. Sander",
+        "Germain Vivier-Ardisson",
+        "Tianlin Liu",
+        "Vincent Roulet"
+      ],
+      "latest_record_url": "https://arxiv.org/abs/2512.15605",
+      "license_note": "The paper source archive is redistributed as retrieved from arXiv; consult the source archive metadata and paper record for its license.",
+      "openreview_url": "https://openreview.net/forum?id=997oprE4sh",
+      "pinned_version": "v2",
+      "pinned_version_date": "2026-01-29",
+      "title": "Autoregressive Language Models are Secretly Energy-Based Models: Insights into the Lookahead Capabilities of Next-Token Prediction"
+    }
+  },
+  "status": "SCOPED_PASS",
+  "strict_status": "NOT_READY",
+  "tests_passed": true,
+  "verified_claims": 5
+}

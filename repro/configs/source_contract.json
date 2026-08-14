@@ -1,9 +1,12 @@
 {
   "arxiv_id": "2512.15605v2",
-  "source_tar": "inputs/arxiv-2512.15605v2-source.tar",
+  "source_tar": "source/arxiv-v2/arxiv-2512.15605v2-source.tar",
   "source_tar_sha256": "fb63f908ce4303b8630b54d6025314eb7e93d2b32d3dca55843f44d9beadee5d",
   "primary_tex_member": "main.tex",
+  "primary_tex_path": "source/arxiv-v2/main.tex",
   "primary_tex_sha256": "5f0c44df3f610d0ca6d688e5a78d3d4a0f193f78189c2d9d5d6c62b8203733ad",
+  "primary_pdf_path": "docs/primary-v2.pdf",
+  "primary_pdf_sha256": "a5fb0b512cfd09d267f2bab8077f35c80afb67c9fb525ce2c4c11a4cb438966c",
   "required_anchors": [
     "\\begin{proposition}[Bijection in function space]\\label{prop:bijection}",
     "p^\\ebm_{\\Rsub{r}}(\\y | \\x) &= p^\\arm_q(\\y | \\x)",

@@ -5,7 +5,6 @@ import argparse
 import itertools
 import json
 import math
-from datetime import UTC, datetime
 from pathlib import Path
 
 import numpy as np
@@ -347,7 +346,6 @@ def main() -> None:
         "paper": "997oprE4sh",
         "arxiv": "2512.15605v2",
         "seed": SEED,
-        "generated_at": datetime.now(UTC).isoformat(),
         "summary": summary,
         "all_claims_passed": all(summary[f"claim_{index}"]["passed"] for index in range(1, 6)),
         "all_controls_passed": summary["controls"]["passed"],

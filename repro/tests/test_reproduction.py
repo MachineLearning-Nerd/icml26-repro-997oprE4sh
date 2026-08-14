@@ -20,7 +20,7 @@ def load(name, path):
 
 REPRODUCE = load("arm_ebm_reproduce", ROOT / "repro/src/reproduce.py")
 VERIFY = load("arm_ebm_verify", ROOT / "repro/src/independent_verify.py")
-GATE = load("arm_ebm_gate", ROOT / "repro/src/prepublish_gate.py")
+GATE = load("arm_ebm_gate", ROOT / "repro/src/publication_gate.py")
 
 
 class ReproductionTests(unittest.TestCase):
@@ -89,19 +89,17 @@ class ReproductionTests(unittest.TestCase):
             source = Path(directory) / "source.json"
             bundle = Path(directory) / "bundle.jsonl"
             source.write_text('{"value":1}\n')
-            record = {"path": str(source), "sha256": GATE.sha256(source), "size": source.stat().st_size, "encoding": "json", "payload": {"value": 1}}
+            record = {"path": str(source), "sha256": GATE.sha256(source), "bytes": source.stat().st_size, "encoding": "json", "payload": {"value": 1}}
             bundle.write_text(json.dumps(record) + "\n")
             source.write_text('{"value":2}\n')
             with self.assertRaises(RuntimeError):
                 GATE.validate_artifact_bundle(bundle, (source,))
 
-    def test_publisher_is_github_first_then_atomic_queue(self):
-        script = (ROOT / "repro/src/publish_after_gate.sh").read_text()
-        push = script.index('gh repo create "$gh_repo"')
-        enqueue = script.index("enqueue_backlog.py")
-        direct_publish = "trackio logbook publish" in script or "hf repo create" in script
-        self.assertLess(push, enqueue)
-        self.assertFalse(direct_publish)
+    def test_publication_documents_and_no_legacy_state(self):
+        for relative in GATE.REQUIRED_DOCUMENTS:
+            self.assertTrue((ROOT / relative).is_file(), relative)
+        self.assertFalse((ROOT / ".trackio").exists())
+        self.assertFalse((ROOT / "inputs").exists())
 
 
 if __name__ == "__main__":

@@ -2,7 +2,4 @@
 __pycache__/
 *.pyc
 .pytest_cache/
-.trackio/metadata.json
-.trackio/logbook/.sync.log
-.trackio/logbook/.sync_lock
-outputs/997oprE4sh_full_evidence_bundle.jsonl
+.DS_Store
