@@ -19,7 +19,7 @@
   "hygiene": {
     "passed": true,
     "scanned_text_files": 24,
-    "tracked_files": 15
+    "tracked_files": 30
   },
   "limitations": [
     "The audit is pinned to arXiv v2 because the challenge source contract is version-specific.",
